@@ -61,6 +61,16 @@ h1, p {text-align: center;}
   background: transparent;
   border: none;
 }
+
+/* Clickable main photograph */
+.series-cover {
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.series-cover:hover {
+  opacity: 0.75;
+}
   
 </style>
 </head>
@@ -125,7 +135,11 @@ h1, p {text-align: center;}
 <body>
 
 <h1>Final Project.</h1>
-<img src="n01aglitch.jpg" alt="N01A Glitch" style="height: 500px; width: auto;">
+<a href="n01aseries.html">
+  <img src="n01aglitch.jpg" alt="N01A Glitch" class="series-cover" style="height: 500px; width: auto;">
+</a>
+
+<p>Click the image to explore the series.</p>
 <p class="content">N01A Glitch Final Project</p>
 <pre class="content">Proposal.
 For this project I will be experimenting with photography and physical materials to create distortions and explore glitch art beyond digital manipulation. My objective is to challenge perspective, perception, and the relationship between digital and physical mediums.

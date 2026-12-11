@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>N01A Glitch - Process</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Bootstrap CSS -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+<!-- jQuery -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<!-- Bootstrap JavaScript -->
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+<style>
+
+/* Navigation */
+.navbar-nav {
+  float: none;
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  padding-left: 0;
+  margin: 0 auto;
+}
+
+.navbar {
+  background-color: #176B67;
+  border: none;
+}
+
+.navbar-nav li a {
+  color: white;
+}
+
+.navbar-nav li a:hover {
+  color: #f4c95d;
+  background-color: transparent;
+}
+
+/* Headings and paragraphs */
+h1, p {
+  text-align: center;
+}
+
+/* Process photo gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+/* Process photographs */
+.gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: zoom-in;
+  transition: opacity 0.3s;
+}
+
+.gallery img:hover {
+  opacity: 0.75;
+}
+
+.gallery button {
+  padding: 0;
+  border: none;
+  background: transparent;
+  align-self: center;
+}
+
+/* Enlarged photograph */
+.lightbox {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.95);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 90vh;
+  object-fit: contain;
+}
+
+/* Close button */
+.close-lightbox {
+  position: absolute;
+  top: 15px;
+  right: 30px;
+  font-size: 45px;
+  color: white;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+/* Back link */
+.back {
+  text-align: center;
+  margin: 40px auto;
+}
+
+.back a {
+  color: #176B67;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container-fluid">
+<nav class="navbar">
+
+  <ul class="navbar-nav">
+
+    <li><a href="index.html">home</a></li>
+
+    <li><a href="mememashup.html">meme</a></li>
+
+    <li><a href="glitchart.html">glitch</a></li>
+
+    <li><a href="minecraft.html">minecraft</a></li>
+
+    <li><a href="3dprint.html">3dprint</a></li>
+
+    <li><a href="netart/index.html">netart</a></li>
+
+    <li><a href="selfie.html">p5.js portrait</a></li>
+
+    <li><a href="diyps.html">diy ps</a></li>
+
+    <li><a href="game.html">Game Interactive</a></li>
+
+    <li><a href="n01aglitch.html">Final Project</a></li>
+
+    <li><a href="about.html">about me</a></li>
+
+  </ul>
+
+</nav>
+</div>
+
+<h1>Creative Process</h1>
+
+<p>Click any photograph to enlarge.</p>
+
+<!-- Four process photographs -->
+<div class="gallery">
+
+  <button onclick="openImage('b1.png')">
+    <img src="b1.png" alt="Process Photo 1">
+  </button>
+
+  <button onclick="openImage('b2.png')">
+    <img src="b2.png" alt="Process Photo 2">
+  </button>
+
+  <button onclick="openImage('b3.png')">
+    <img src="b3.png" alt="Process Photo 3">
+  </button>
+
+  <button onclick="openImage('b4.png')">
+    <img src="b4.png" alt="Process Photo 4">
+  </button>
+
+</div>
+
+<!-- Back to series -->
+<div class="back">
+  <a href="n01aseries.html">Back to Series</a>
+</div>
+
+<!-- Enlarged image overlay -->
+<div class="lightbox" id="lightbox" onclick="closeImage()">
+
+  <button class="close-lightbox" id="closeButton"
+          aria-label="Close enlarged image">&times;</button>
+
+  <img id="largeImage" alt="Enlarged process photograph"
+       onclick="event.stopPropagation()">
+
+</div>
+
+<script>
+
+let previousFocus;
+
+function openImage(image) {
+  previousFocus = document.activeElement;
+  document.getElementById("largeImage").src = image;
+  document.getElementById("lightbox").style.display = "flex";
+  document.getElementById("closeButton").focus();
+  document.body.style.overflow = "hidden";
+}
+
+function closeImage() {
+  document.getElementById("lightbox").style.display = "none";
+  document.body.style.overflow = "";
+  if (previousFocus) {
+    previousFocus.focus();
+  }
+}
+
+// Close image using Escape key
+document.addEventListener("keydown", function(event) {
+  if (event.key === "Escape") {
+    closeImage();
+  }
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>N01A Glitch Series</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Bootstrap CSS -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+<!-- jQuery -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<!-- Bootstrap JavaScript -->
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+<style>
+
+/* Navigation */
+.navbar-nav {
+  float: none;
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  padding-left: 0;
+  margin: 0 auto;
+}
+
+.navbar {
+  background-color: #176B67;
+  border: none;
+}
+
+.navbar-nav li a {
+  color: white;
+}
+
+.navbar-nav li a:hover {
+  color: #f4c95d;
+  background-color: transparent;
+}
+
+/* Headings and paragraphs */
+h1, p {
+  text-align: center;
+}
+
+/* Series gallery */
+.gallery {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  max-width: 1600px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+/* Individual artworks */
+.gallery a {
+  flex: 1;
+  min-width: 0;
+}
+
+.gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+/* Hover effect */
+.gallery img:hover {
+  opacity: 0.75;
+}
+
+/* Back link */
+.back {
+  text-align: center;
+  margin: 40px auto;
+}
+
+.back a {
+  color: #176B67;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  .gallery {
+    flex-direction: column;
+  }
+
+  .gallery a {
+    width: 90%;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container-fluid">
+<nav class="navbar">
+
+  <ul class="navbar-nav">
+
+    <li><a href="index.html">home</a></li>
+
+    <li><a href="mememashup.html">meme</a></li>
+
+    <li><a href="glitchart.html">glitch</a></li>
+
+    <li><a href="minecraft.html">minecraft</a></li>
+
+    <li><a href="3dprint.html">3dprint</a></li>
+
+    <li><a href="netart/index.html">netart</a></li>
+
+    <li><a href="selfie.html">p5.js portrait</a></li>
+
+    <li><a href="diyps.html">diy ps</a></li>
+
+    <li><a href="game.html">Game Interactive</a></li>
+
+    <li><a href="n01aglitch.html">Final Project</a></li>
+
+    <li><a href="about.html">about me</a></li>
+
+  </ul>
+
+</nav>
+</div>
+
+<h1>N01A Glitch Series</h1>
+
+<p>Select an artwork to explore its creative process.</p>
+
+<!-- Three clickable artworks -->
+<div class="gallery">
+
+  <!-- Left artwork -->
+  <a href="bprocess.html">
+    <img src="b.png" alt="First Artwork">
+  </a>
+
+  <!-- Center artwork -->
+  <a href="yprocess.html">
+    <img src="y.png" alt="Second Artwork">
+  </a>
+
+  <!-- Right artwork -->
+  <a href="pprocess.html">
+    <img src="p.png" alt="Third Artwork">
+  </a>
+
+</div>
+
+<!-- Back to main project -->
+<div class="back">
+  <a href="n01aglitch.html">Back to Final Project</a>
+</div>
+
+</body>
+</html>
